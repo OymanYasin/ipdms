@@ -1,0 +1,26 @@
+# Default: normalize text files and use LF line endings
+* text=auto eol=lf
+
+# Windows batch scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary documents
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+
+# Binary images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+
+# Binary archives and packages
+*.zip binary
+*.gz binary
+*.7z binary
+*.nupkg binary
