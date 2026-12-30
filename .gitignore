@@ -221,3 +221,72 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ============================================================
+# IPDMS-specific exclusions
+# ============================================================
+
+# Environment configuration and credentials
+.env.*
+!.env.example
+!.env.*.example
+
+credentials.json
+client_secret*.json
+token.json
+token.pickle
+secrets/
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local runtime data
+/data/
+/documents/
+/staging/
+/runtime/
+/logs/
+/backups/
+/exports/
+/temp/
+
+# Database files
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+
+# Local AI models
+/models/
+*.gguf
+*.safetensors
+
+# Docker and persistent service data
+/infra/volumes/
+/infra/postgres-data/
+/infra/paperless-data/
+/infra/redis-data/
+
+# UiPath generated files and local state
+**/.local/
+**/.objects/
+**/.screenshots/
+**/.settings/
+*.nupkg
+
+# Visual Studio Code local configuration
+.vscode/*
+!.vscode/extensions.json
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
